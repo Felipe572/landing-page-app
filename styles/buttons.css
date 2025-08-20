@@ -1,5 +1,5 @@
 .btn {
-    --btn-bg-color: var(--text-color-secondary);
+    --btn-bg-color: var(--text-color-primary);
     --btn-color: var(--bg-color);
 
     border: 0;
