@@ -3,6 +3,8 @@
 
     & img[src*="music"] {
         width: 12.875rem;
+        display: block;
+        margin: 0 auto;
     }
 
     & h1 {
